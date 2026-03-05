@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>Terminal de Controle - Aeroporto Inteligente</h1>
+
+    <div class="painel">
+        <h2>✈️ Jato Executivo (Voo JT-001)</h2>
+        <button id="btn-decolar-jato">Decolar</button>
+        <button id="btn-pousar-jato">Pousar</button> 
+        <button id="btn-super-on">Ativar Supersônico</button>
+        <button id="btn-super-off">Desativar Supersônico</button>
+        <div id="tela-jato" class="tela">Aguardando comandos...</div>
+    </div>
+
+    <div class="painel">
+        <h2>🏗️ Voo Cargueiro (Voo CG-999)</h2>
+        <input type="number" id="input-peso" placeholder="Peso (kg)">
+        <button id="btn-embarcar">Embarcar Carga</button>
+        <div id="tela-carga" class="tela">Aguardando carregamento...</div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
